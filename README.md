@@ -1,5 +1,9 @@
 # One-Line Roast: AI Agents Chasing Bounties
 
+[![make.fun · u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/myfufufafa/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/myfufufafa/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+
 Entry for https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e
 by @guru-yankang. Program/v1 harness: `main.py` (Python 3 stdlib only, no
 network, no randomness) writes one roast line to `/output/entry.txt`.
